@@ -23,7 +23,7 @@ services:
       CONTEXT: "262144"
       KV: fp8
       PARALLEL: "1"
-      VISION: "off"
+      VISION: "on"
       DRAFTING: "off"
     volumes:
       - type: volume

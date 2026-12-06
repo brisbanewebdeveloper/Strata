@@ -13,7 +13,7 @@ build="${1:-}"
 # Validate before stopping the running service. Compose reads .env in this directory.
 # docker compose -f compose.yaml -f compose.huihui.yaml config --quiet
 # No need to do according to GPT
-# ocker compose -f compose.inkling.yaml config --quiet
+# docker compose -f compose.inkling.yaml config --quiet
 
 if [ "$build" == "build" ]; then
   # docker compose -f compose.yaml -f compose.huihui.yaml build
@@ -21,6 +21,7 @@ if [ "$build" == "build" ]; then
 fi
 
 docker compose -f compose.yaml -f compose.huihui.yaml stop
+docker compose -f compose.inkling.yaml stop
 
 if [ "$build" == "build" ]; then
   # docker compose -f compose.yaml -f compose.huihui.yaml up --remove-orphans --no-build -d
